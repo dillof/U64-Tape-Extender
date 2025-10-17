@@ -1,0 +1,8 @@
+.DS_Store
+/jlcpcb
+*/*-backups
+fp-info-cache
+jlcpcb
+*.lck
+\#auto_saved_files\#
+bom
